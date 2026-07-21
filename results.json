@@ -1,0 +1,29 @@
+{
+  "model": "prajjwal1/bert-tiny",
+  "device": "cpu",
+  "train_size": 512,
+  "test_size": 256,
+  "epochs": 1,
+  "batch_size": 16,
+  "max_length": 128,
+  "learning_rate": 2e-05,
+  "seed": 42,
+  "mean_train_loss_by_epoch": [
+    0.6875150203704834
+  ],
+  "accuracy": 0.5859375,
+  "precision_positive": 0.6607142857142857,
+  "recall_positive": 0.29838709677419356,
+  "f1_positive": 0.4111111111111111,
+  "confusion_matrix_rows_true_cols_pred": [
+    [
+      113,
+      19
+    ],
+    [
+      87,
+      37
+    ]
+  ],
+  "runtime_seconds": 534.6642133999994
+}
