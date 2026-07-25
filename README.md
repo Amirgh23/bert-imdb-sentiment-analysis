@@ -1,3 +1,7 @@
+# English Overview
+
+This repository contains the source code and documentation for Amirgh23's **bert-imdb-sentiment-analysis** project. Follow the English sections and commands below for setup and usage.
+
 # BERT Sentiment Analysis on the IMDB Dataset
 
 [فارسی](#نسخه-فارسی) | [English](#english-version)
@@ -120,3 +124,9 @@ python bert_imdb.py
 ## License
 
 This project is released under the MIT License.
+
+---
+
+## فارسی
+
+این مخزن شامل کد و مستندات پروژهٔ **bert-imdb-sentiment-analysis** است. برای نصب، اجرا و جزئیات فنی، دستورهای بخش انگلیسی را دنبال کنید.
